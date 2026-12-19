@@ -1,20 +1,31 @@
 # Financial Information Collector
 
-An automated collection site for US stock market information — news, futures, institutional positions, policy risks and macro data — refreshed every 10 minutes.
+A standalone, GitHub-ready version of my automated financial-information collection site.
 
-## Features
-- Collects market news, prices and analysis every 10 minutes
-- Every item is sourced and timestamped
-- Coverage: debt markets, options, fund flows, CDS pricing, policy and macro risks
-- Plain-language first: each briefing entry leads with what the indicator means before the numbers
-- 14-day calendar to browse past issues or follow the latest
+## What it collects
 
-## Data sources
-- Deribit (BTC/ETH DVOL, fetched server-side with fetch timestamps)
-- Public market news and data feeds
+- Federal Reserve, European Central Bank, and U.S. SEC public headlines
+- BTC-USD and ETH-USD spot prices from Coinbase Exchange
+- BTC and ETH DVOL from Deribit (implied volatility, not price direction)
+- A timestamped JSON snapshot at `data/latest.json`
+- A static `index.html` page generated from the latest snapshot
+
+## Automation
+
+`.github/workflows/collect.yml` runs the collector every hour and commits a new snapshot when the data changes. GitHub may delay scheduled workflows.
+
+## Run locally
+
+```bash
+python3 collector.py
+```
+
+No API key or third-party Python package is required.
+
+## Scope
+
+This repository is the portable public version. My original hosted site collects additional debt, options, capital-flow, news, CDS, and analysis content on a server; that private/server component is not reproduced here.
 
 ## Tech
-Python · JavaScript · REST APIs · scheduled collection every 10 minutes
 
-## Notes
-Built and maintained by Weizhi Gao, a second-year AI undergraduate. CDS figures are market-implied insurance prices, not realized defaults.
+Python standard library, GitHub Actions, HTML, and CSS.
