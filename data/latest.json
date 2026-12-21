@@ -1,12 +1,18 @@
 {
-  "generated_at_utc": "2026-12-21T12:42:00.987215+00:00",
+  "generated_at_utc": "2026-12-21T21:29:34.162341+00:00",
   "indicators": {
-    "btc_usd": 45082.46,
-    "eth_usd": 1491.13,
-    "btc_dvol": 69.37,
-    "eth_dvol": 75.24
+    "btc_usd": 44793.45,
+    "eth_usd": 1472.52,
+    "btc_dvol": 66.08,
+    "eth_dvol": 73.68
   },
   "headlines": [
+    {
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published": "Mon, 21 Dec 2026 21:00:00 GMT"
+    },
     {
       "source": "Federal Reserve",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -48,12 +54,6 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "published": "Wed, 9 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "published": "Fri, 4 Dec 2026 21:30:00 GMT"
     },
     {
       "source": "European Central Bank",
@@ -105,6 +105,12 @@
     },
     {
       "source": "U.S. SEC",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "published": "Mon, 21 Dec 2026 11:52:41 -0500"
+    },
+    {
+      "source": "U.S. SEC",
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
       "published": "Fri, 18 Dec 2026 16:12:39 -0500"
@@ -144,12 +150,6 @@
       "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
       "published": "Fri, 11 Dec 2026 12:39:07 -0500"
-    },
-    {
-      "source": "U.S. SEC",
-      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
-      "published": "Fri, 11 Dec 2026 11:18:00 -0500"
     }
   ],
   "errors": [],
