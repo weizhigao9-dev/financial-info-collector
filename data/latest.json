@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-21T04:29:18.405314+00:00",
+  "generated_at_utc": "2026-12-21T12:42:00.987215+00:00",
   "indicators": {
-    "btc_usd": 45565.55,
-    "eth_usd": 1507.03,
-    "btc_dvol": 68.96,
-    "eth_dvol": 74.21
+    "btc_usd": 45082.46,
+    "eth_usd": 1491.13,
+    "btc_dvol": 69.37,
+    "eth_dvol": 75.24
   },
   "headlines": [
     {
@@ -57,6 +57,24 @@
     },
     {
       "source": "European Central Bank",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "published": "Mon, 21 Dec 2026 12:00:00 +0100"
+    },
+    {
+      "source": "European Central Bank",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "published": "Mon, 21 Dec 2026 12:00:00 +0100"
+    },
+    {
+      "source": "European Central Bank",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "published": "Mon, 21 Dec 2026 01:00:00 +0100"
+    },
+    {
+      "source": "European Central Bank",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
       "published": "Fri, 18 Dec 2026 15:00:00 +0100"
@@ -84,24 +102,6 @@
       "title": "ECB selects design for new euro banknotes",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "published": "Mon, 14 Dec 2026 17:40:00 +0100"
-    },
-    {
-      "source": "European Central Bank",
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "published": "Mon, 14 Dec 2026 16:00:00 +0100"
-    },
-    {
-      "source": "European Central Bank",
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "published": "Thu, 10 Dec 2026 08:00:00 +0100"
-    },
-    {
-      "source": "European Central Bank",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "published": "Wed, 09 Dec 2026 18:30:00 +0100"
     },
     {
       "source": "U.S. SEC",
