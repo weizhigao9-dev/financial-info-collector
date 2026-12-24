@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-24T05:52:26.993765+00:00",
+  "generated_at_utc": "2026-12-24T13:25:44.816505+00:00",
   "indicators": {
-    "btc_usd": 47767.91,
-    "eth_usd": 1544.38,
-    "btc_dvol": 63.37,
-    "eth_dvol": 70.31
+    "btc_usd": 48489.86,
+    "eth_usd": 1566.09,
+    "btc_dvol": 63.02,
+    "eth_dvol": 71.38
   },
   "headlines": [
     {
@@ -57,6 +57,12 @@
     },
     {
       "source": "European Central Bank",
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "published": "Thu, 24 Dec 2026 08:00:00 +0100"
+    },
+    {
+      "source": "European Central Bank",
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
       "published": "Mon, 21 Dec 2026 12:00:00 +0100"
@@ -96,12 +102,6 @@
       "title": "Monetary policy decisions",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "published": "Thu, 17 Dec 2026 14:15:00 +0100"
-    },
-    {
-      "source": "European Central Bank",
-      "title": "ECB selects design for new euro banknotes",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "published": "Mon, 14 Dec 2026 17:40:00 +0100"
     },
     {
       "source": "U.S. SEC",
