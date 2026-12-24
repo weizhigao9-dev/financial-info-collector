@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-24T13:25:44.816505+00:00",
+  "generated_at_utc": "2026-12-24T19:49:45.714861+00:00",
   "indicators": {
-    "btc_usd": 48489.86,
-    "eth_usd": 1566.09,
-    "btc_dvol": 63.02,
-    "eth_dvol": 71.38
+    "btc_usd": 48330.73,
+    "eth_usd": 1532.65,
+    "btc_dvol": 65.39,
+    "eth_dvol": 72.67
   },
   "headlines": [
     {
