@@ -1,10 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T18:28:57.888067+00:00",
+  "generated_at_utc": "2027-01-01T00:03:33.401679+00:00",
   "indicators": {
-    "btc_usd": 49054.58,
-    "eth_usd": 1579.68,
-    "btc_dvol": 60.41,
-    "eth_dvol": 68.32
+    "btc_usd": 49327.15,
+    "eth_usd": 1598.45
   },
   "headlines": [
     {
@@ -152,7 +150,10 @@
       "published": "Fri, 11 Dec 2026 12:39:07 -0500"
     }
   ],
-  "errors": [],
+  "errors": [
+    "btc_dvol: HTTP Error 400: Bad Request",
+    "eth_dvol: HTTP Error 400: Bad Request"
+  ],
   "notes": {
     "dvol": "DVOL measures implied volatility, not price direction.",
     "scope": "Standalone public collector; the original hosted site has additional server-side collection and analysis."
